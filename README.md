@@ -48,5 +48,3 @@ LinkedIn: http://www.linkedin.com/in/huriye-g%C3%BCng%C3%B6r-a66509298
 Email: huriyeg25@gmail.com
 
 
-- ⚡ Fun fact: ...
--->
