@@ -1,16 +1,52 @@
-## Hi there 👋
+## Hi 👋 I'm Huriye
 
 <!--
-**huriyegungorr/huriyegungorr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+🎓 3rd-year Software Engineering student at Kırklareli University  
+🤖 Interested in Artificial Intelligence, Algorithms & Cybersecurity  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+I focus on building solid software foundations with clean architecture and
+object-oriented principles. I enjoy learning new technologies and applying
+them through hands-on projects.
+
+---
+
+### 🔍 Areas of Interest
+- Artificial Intelligence & Machine Learning  
+- Cybersecurity  
+- Algorithms & Data Structures  
+- Software Design Patterns  
+
+---
+
+### 🛠 Technologies & Tools
+- Languages: Java, Python, PHP  
+- Web: HTML, CSS  
+- Databases: MySQL , SQL Server
+- Tools: Git, GitHub  
+- Concepts: OOP, MVC, Design Patterns  
+
+---
+
+### 📌 Featured Projects
+- **Travel Guide Web App**  
+  PHP & MySQL based interactive web application with user authentication and content management.
+
+- **Library Management System**  
+  JavaFX desktop application built with MVC architecture and design patterns.
+
+---
+
+### 🌱 Currently
+- Improving my skills in Machine Learning & Data Analysis  
+- Participating in AI and Cybersecurity training programs  
+
+---
+
+📫 Connect with me on  
+LinkedIn: http://www.linkedin.com/in/huriye-g%C3%BCng%C3%B6r-a66509298
+Email: huriyeg25@gmail.com
+
+
 - ⚡ Fun fact: ...
 -->
