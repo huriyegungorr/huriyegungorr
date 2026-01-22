@@ -1,4 +1,4 @@
-## Hi 👋 I'm Huriye
+## Hi 👋 I'm Huriye Güngör
 
 
 
@@ -15,7 +15,7 @@ them through hands-on projects.
 - Artificial Intelligence & Machine Learning  
 - Cybersecurity  
 - Algorithms & Data Structures  
-- Software Design Patterns  
+- Software Design Patterns  with Java
 
 ---
 
