@@ -1,6 +1,6 @@
 ## Hi 👋 I'm Huriye
 
-<!--
+
 
 🎓 3rd-year Software Engineering student at Kırklareli University  
 🤖 Interested in Artificial Intelligence, Algorithms & Cybersecurity  
